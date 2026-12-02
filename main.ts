@@ -41,6 +41,7 @@ function main(): void {
   validateSlogan(slogan);
   mkdirSync(dirname(OUTPUT_PATH), { recursive: true });
   writeFileSync(OUTPUT_PATH, slogan, "utf8");
+  console.log(slogan);
   console.log(`wrote ${[...slogan].length} characters to ${OUTPUT_PATH}`);
 }
 
